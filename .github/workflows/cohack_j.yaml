@@ -1,0 +1,11 @@
+name: cohack_j
+
+on: [push]
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello
+        run: echo "hello"
+        
